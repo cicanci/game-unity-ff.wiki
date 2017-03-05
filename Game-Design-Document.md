@@ -4,7 +4,42 @@
 
 ## 1. Story and Gameplay
 
+### 1.1 Story
+
+Capitan is a former top ranked captain of the Galaxy Federation that commanded a ship part of the Final Frontier program, which aimed to find new planets in the Lost Galaxy zone to terraform into new colonies. He had a young partner, Jack, that died in an ambush performed by the Forgotten People, a group of rebels that don't accept the Galaxy Federation command. Jack is now the ship A.I. and Caption is alone in the galaxy searching for destroyed ship parts to sell in the Black Market. His boring life started to change when he started to chase a weird ship.
+
+### 1.2 Gameplay
+
+The player objective is to help Captain to earn credits, reputation and upgrade his ship. The combination of aesthetic and attributes can make the player's ship truly unique in the galaxy. During the story, the Caption will figure out more about the Lost Galaxy zone, the Forgotten People and the Galaxy Federation, as well as explore new worlds to profit.
+
+The game mechanics are based on third person shooters that take place on space. The ship upgrades will make it faster, stronger and deadly to all other ships that step on its way. Sometimes the player will have to make a decision which will impact his reputation and relation with an specific faction, group or Galaxy Federation members. The game balance will determined by the player actions and decisions, making the game very challenging based on bad or risky choices.
+
 ## 2. Game Flow
+
+The ship have 8 slots, and each slot can have 1 active equipment or upgrade and up to 9 swappable items. All players items can be stored in the Vault, so he can focus on carry only the items that he needs for a specific mission or exploration. The slots are the following:
+
+- [1] Primary Weapon: Attack, no reload
+- [2] Special Weapon: Attack, reload
+- [3] Heavy Weapon: Attack, slow reload
+- [4] Shield: Increase Defense
+- [5] Ship System: TBD
+- [6] Ship Engine: TBD
+- [7] Ship Thruster: TBD
+- [8] Ship Body: TBD
+
+The equipped items have attributes affect the ship status, and a set of the same collection can add a bonus value to the attributes. The attributes are the following:
+
+- Attack: Increases the ship damage
+- Defense: Reduces the ship damage received
+- Speed: Increases the ship boost
+- Cargo: Increases the amount of cargo that the ship can carry
+
+Equipments and upgrades, which are items, can be found in explorations, purchased using credits, or crafted combining items. Any item can be scrapped for credits and items if they were crafted or high tier. The item tiers are the following:
+
+- Common: White border
+- Uncommon: Blue border
+- Rare: Purple border
+- Exotic/Epic: Orange border
 
 ## 3. Characters and Controls
 
