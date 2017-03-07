@@ -43,6 +43,16 @@ Equipments and upgrades, which are items, can be found in explorations, purchase
 
 ## 3. Characters and Controls
 
+### 3.1 Characters
+
+#### 3.1.1 Captain
+
+The player controls the Captain's ship across the galaxy.
+
+#### 3.1.2 Jack
+
+Jack is the ship's A.I. that helps the player with useful information about the missions.
+
 ## 4. Main Gameplay Concepts and Platform Specific Features
 
 ## 5. Game World
