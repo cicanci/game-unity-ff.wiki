@@ -53,7 +53,37 @@ The player controls the Captain's ship across the galaxy.
 
 Jack is the ship's A.I. that helps the player with useful information about the missions.
 
+### 3.2 Controls
+
+#### 3.2.1 Desktop
+
+- Mouse moviment to control the space ship direction
+
+- W, A, S and D keys to control the space ship acceleration
+
+- Mouse left button to shoot the current weapon
+
+- Mouse wheel or Q/E keys to change the current weapon
+
+- 1, 2, 3 or 4 to select a loadout
+
+#### 3.2.2 Mobile
+
+- Touch arrows to control the space ship direction;
+
+- Touch button to control the space ship acceleration (TBD)
+
+- Touch button to shoot the current weapon
+
+- Touch button to change the current weapon
+
+- Touch button to select a loadout (TBD)
+
 ## 4. Main Gameplay Concepts and Platform Specific Features
+
+### 4.1 Main Gameplay Concepts
+
+### 4.2 Platform Specific Features
 
 ## 5. Game World
 
@@ -61,6 +91,22 @@ Jack is the ship's A.I. that helps the player with useful information about the 
 
 ## 7. Mechanics and Power-ups
 
+### 7.1 Mechanics 
+
+### 7.2 Power-ups
+
 ## 8. Enemies and Bosses
 
-## 9. Cutscenes, Bonus Material, and Comps
+### 8.1 Enemies
+
+### 8.2 Bosses
+
+## 9. Cutscenes, Bonus Material, and Competition
+
+### 9.1 Cutscenes
+
+### 9.2 Bonus Material
+
+### 9.3 Competition
+
+## 10. Trailers
