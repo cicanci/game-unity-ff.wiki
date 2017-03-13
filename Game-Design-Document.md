@@ -51,13 +51,13 @@ The player controls the Captain's ship across the galaxy.
 
 #### 3.1.2 Jack
 
-Jack is the ship's A.I. that helps the player with useful information about the missions.
+Jack is the ship's A.I. that helps the player with useful information about missions, planets, systems, space ships, people and items.
 
 ### 3.2 Controls
 
 #### 3.2.1 Desktop
 
-- Mouse moviment to control the space ship direction
+- Mouse movement to control the space ship direction
 
 - W, A, S and D keys to control the space ship acceleration
 
@@ -83,7 +83,15 @@ Jack is the ship's A.I. that helps the player with useful information about the 
 
 ### 4.1 Main Gameplay Concepts
 
+The game is a sandbox that allows the player to explorer systems in the galaxy, make trades or enemies. The space ship can be upgraded at any time by equipping the items from the user inventories, as described in the section 2. 
+
+The player can find new space ships to buy, but he will have to sell the current space ship as part of the deal. The upgrade items can work on any space ship, and they will be kept in the player's inventory.
+
+There are missions in the main quest story line and some side quests that will reward the player with equipments, items and credits. The player is not obligated to do any mission, he can only explore the systems, but that won't make his progress go any further. 
+
 ### 4.2 Platform Specific Features
+
+The player will have to create an account with their e-mail to log into the game. This will allow the player to find friends and meet other players in the game. On mobile platforms, such as Android and iOS, the user account can be binded into a player social account, such as Facebook, Google Play Games or Game Center (TBD).
 
 ## 5. Game World
 
