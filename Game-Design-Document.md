@@ -97,6 +97,20 @@ The player will have to create an account with their e-mail to log into the game
 
 ## 6. Interface
 
+### 6.1 Game
+
+![Final Frontier](http://gamedeveloper.com.br/content/images/2016/09/ff-shoot-1-1.jpg)
+
+The player can shoot using the aim in the center of the screen. It is possible to swap between primary, special and heavy weapons (TBD).
+
+The bottom bar shows the spaceship defense when it takes a hit (TBD).
+
+### 6.2 Inventory
+
+![Final Frontier](http://gamedeveloper.com.br/content/images/2016/10/ff-ui-expand-right.jpg)
+
+The player can have up to 9 items per upgrade slot, and the item can be equipped when click or touched on it. That action swaps the current item equipped. This screen also shows the spaceship stats, class and level.
+
 ## 7. Mechanics and Power-ups
 
 ### 7.1 Mechanics 
