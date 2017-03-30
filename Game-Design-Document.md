@@ -95,6 +95,8 @@ The player will have to create an account with their e-mail to log into the game
 
 ## 5. Game World
 
+A galaxy with different systems with planets and moons that the player can interact with doing trades, quests or just exploring options. They player wont visit the planet or moon, but he will be able to see all available options once he is near the planet's or moon's orbit. 
+
 ## 6. Interface
 
 ### 6.1 Game
@@ -115,7 +117,11 @@ The player can have up to 9 items per upgrade slot, and the item can be equipped
 
 ### 7.1 Mechanics 
 
+The player can shoot at anything that is in front of him, from asteroids to spaceships, but he may need to deal with the consequences of enemies and ambushes. The spaceship upgrades will make all weapons powerful and the shield more resistent to impacts and shoots. The aim system will help the player to get the shoot right in the enemy or obstacle. Any shoot or collision will damage the spaceship's shield, and may lead to an explosion if it is not repaired.
+
 ### 7.2 Power-ups
+
+Items can be equipped in the spaceship's inventory slots to increase attributes and change weapons. Weapons also have an energy type that can cause more damage to a type of spaceship, as well as there are some special shields to resist to damage types (TBD).
 
 ## 8. Enemies and Bosses
 
