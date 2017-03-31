@@ -153,15 +153,15 @@ TBD.
 
 In [No Man's Sky](https://en.wikipedia.org/wiki/No_Man%27s_Sky) the player character, known as the Traveller, wakes up on a remote planet near their crashed spacecraft. They receive a message from an entity called "The Atlas" that offers its guidance, directing the character to make the necessary repairs to the spacecraft and collecting the resources needed to fuel a hyperspace jump to another solar system. En route, they encounter individual members of three alien species, the Gek, the Korvax, and the Vy'keen, that inhabit the galaxy.
 
-## 10. Trailers
+### 9.4. Trailers
 
-### 10.1 Be My Girl
+#### 9.4.1 Be My Girl
 
 Captain whats a mysterious spaceship that shows up during a boring day. 
 
 Background music: [Jet - Are you Gonna Be My Girl](https://www.youtube.com/watch?v=tuK6n2Lkza0).
 
-### 10.2 Jack
+#### 9.4.2 Jack
 
 Jack was a good friend of the Captain which died in a tragical ambush. Now, the Jack's voice is the spaceship A.I.
 
